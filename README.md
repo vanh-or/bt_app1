@@ -50,6 +50,8 @@
 4. Bấm **Add Screen...** tạo **`Screen3`**, thêm 2 `TextBox` (`txtChieuDai`, `txtChieuRong` – tích chọn `NumbersOnly`), `Button` (`btnGiai`), `Label` (`lblKetQua`), `Button` (`btnXoa`, `btnVeTrangChu`).
 5. Chuyển sang tab **Blocks** ở góc trên bên phải để ghép các khối sự kiện `when ... Click do`, khối điều khiển `open another screen` / `close screen`, khối kiểm tra `if ... then ... else` và khối toán học `+`, `×`.
 
+![Giao diện thiết kế trên MIT App Inventor](./anh_minh_chung/image1.png)
+
 ---
 
 ## 4. Kết quả Build: File APK và Mã QR dùng để làm gì?
@@ -63,6 +65,8 @@ Trên thanh menu chọn **Build $\rightarrow$ Android App (.apk)**. Sau khoảng
   - Chứa đường dẫn tải trực tiếp file `.apk` tạm thời từ máy chủ MIT App Inventor (thường có hiệu lực trong khoảng 2 giờ).
   - Dùng để **đưa camera điện thoại (hoặc ứng dụng MIT AI2 Companion) quét trực tiếp** là tải và cài được app ngay lên điện thoại Android thật mà không cần dây cáp USB hay truyền file thủ công.
 
+![Kết quả Build file APK và mã QR trên MIT App Inventor](./anh_minh_chung/image2.png)
+
 ---
 
 ## 5. Cài đặt lên Máy ảo giả lập APK và Điện thoại Android thật
@@ -74,10 +78,18 @@ Có thể dùng bất kỳ trình giả lập Android nào như **LDPlayer**, **
 3. Chờ vài giây để hệ thống báo cài đặt thành công, sau đó bấm vào icon **GiaiToanHinhChuNhat** trên màn hình chính máy ảo để chạy ứng dụng.
 *(Nếu dùng Android Studio Emulator, có thể chạy lệnh `adb install GiaiToanHinhChuNhat.apk`).*
 
+![Màn hình chính Screen1 trên giả lập BlueStacks](./anh_minh_chung/image3.png)
+
+![Màn hình thông tin tác giả Screen2 trên giả lập BlueStacks](./anh_minh_chung/image5.png)
+
+![Màn hình giải toán Screen3 trên giả lập BlueStacks](./anh_minh_chung/image4.png)
+
 ### B. Cài đặt trên điện thoại thật Android
 1. Mở camera (hoặc ứng dụng quét QR / Zalo / MIT AI2 Companion) quét mã QR hiển thị sau khi Build, hoặc copy tệp `.apk` vào bộ nhớ điện thoại rồi mở bằng trình quản lý tệp.
 2. Khi Android hỏi quyền bảo mật, chọn **Cài đặt (Settings) $\rightarrow$ Cho phép cài đặt ứng dụng từ nguồn không xác định (Install unknown apps)**.
 3. Nhấn **Cài đặt (Install)** $\rightarrow$ chờ hoàn tất $\rightarrow$ nhấn **Mở (Open)** để sử dụng app.
+
+![Ứng dụng chạy thực tế 3 màn hình trên điện thoại Android](./anh_minh_chung/image6.png)
 
 ---
 
